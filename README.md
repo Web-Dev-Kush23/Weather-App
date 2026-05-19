@@ -1,70 +1,204 @@
-# Getting Started with Create React App
+# 🌦️ Weather App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern and responsive Weather Application built using **ReactJS** and the **Visual Crossing Weather API**.  
+The app allows users to search weather conditions for any city worldwide with real-time weather information, 5-day forecast, dark mode, geolocation support, and search history.
 
-## Available Scripts
+# 🚀 Features
 
-In the project directory, you can run:
+## ✅ Core Features
+- Search weather by city name
+- Real-time temperature display
+- Humidity information
+- Wind speed details
+- Weather condition icons
+- Current date & time
+- Dynamic weather backgrounds
+  
+## 🌍 Advanced Features
+- Current location weather using Geolocation API
+- 5-Day weather forecast
+- Dark / Light mode toggle
+- Loading state while fetching API
+- Error handling for invalid cities
+- Recent search history using Local Storage
+- Search city using Enter key
+- Responsive UI design
 
-### `npm start`
+# 🛠️ Technologies Used
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- ReactJS
+- JavaScript (ES6)
+- CSS3
+- Visual Crossing Weather API
+- HTML5
+- Local Storage API
+- Geolocation API
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+# 📂 Project Structure
 
-### `npm test`
+```bash
+src/
+│
+├── Assets/
+│   ├── clear.png
+│   ├── cloud.png
+│   ├── drizzle.png
+│   ├── humidity.png
+│   ├── rain.png
+│   ├── search.png
+│   ├── snow.png
+│   └── wind.png
+│
+├── Components/
+│   ├── WeatherApp.jsx
+│   └── WeatherApp.css
+│
+├── App.js
+└── index.js
+```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+# ⚙️ Installation & Setup
 
-### `npm run build`
+## 1️⃣ Clone Repository
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```bash
+git clone https://github.com/your-username/weather-app.git
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 2️⃣ Navigate to Project Folder
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```bash
+cd weather-app
+```
 
-### `npm run eject`
+## 3️⃣ Install Dependencies
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```bash
+npm install
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 4️⃣ Start Development Server
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+```bash
+npm start
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+The app will run at:
 
-## Learn More
+```bash
+http://localhost:3000
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+# 🔑 API Configuration
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+This project uses the Visual Crossing Weather API.
 
-### Code Splitting
+## Get Free API Key
+Visit:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+https://www.visualcrossing.com/weather-api
 
-### Analyzing the Bundle Size
+## Replace API Key
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+Inside `WeatherApp.jsx`
 
-### Making a Progressive Web App
+```js
+let api_key = "YOUR_API_KEY";
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+Replace with your actual API key.
 
-### Advanced Configuration
+# 🌐 API Endpoint Used
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+```bash
+https://weather.visualcrossing.com/VisualCrossingWebServices/rest/services/timeline/{CITY_NAME}?unitGroup=metric&key=YOUR_API_KEY&contentType=json
+```
 
-### Deployment
+# 📸 Application Features Preview
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## 🔍 Search Weather
+Search weather conditions for any city worldwide.
 
-### `npm run build` fails to minify
+## 🌡️ Real-Time Data
+- Temperature
+- Humidity
+- Wind Speed
+- Feels Like
+- UV Index
+- Pressure
+- Sunrise & Sunset
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## 📅 Forecast
+5-day weather forecast cards.
+
+## 🌙 Dark Mode
+Switch between Light & Dark themes.
+
+## 📍 Geolocation
+Automatically fetch weather based on user location.
+
+# 📦 Available Scripts
+
+## Start Development Server
+
+```bash
+npm start
+```
+
+## Create Production Build
+
+```bash
+npm run build
+```
+
+## Run Tests
+
+```bash
+npm test
+```
+
+# 🎨 Future Improvements
+
+- Hourly Weather Forecast
+- Air Quality Index (AQI)
+- Weather Maps
+- Voice Search
+- Animated Weather Icons
+- Multi-language Support
+- PWA Support
+- Weather Alerts & Notifications
+
+# 📱 Responsive Design
+
+The application is fully responsive and works on:
+- Desktop
+- Tablet
+- Mobile Devices
+
+# 🚀 Deployment
+
+You can deploy this app on:
+
+- Vercel
+- Netlify
+- GitHub Pages
+
+# 📚 Learning Outcomes
+
+This project demonstrates:
+- React Hooks (`useState`, `useEffect`)
+- API Fetching
+- State Management
+- Conditional Rendering
+- Local Storage Usage
+- Geolocation API
+- Dynamic UI Rendering
+- Responsive Design
+
+# 👨‍💻 Author
+
+Developed by Himanshu Kushwaha
+
+# 📄 License
+
+This project is open-source and available under the MIT License.
